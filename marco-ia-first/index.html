@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>La ruta hacia una empresa IA-First</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Marco de referencia, 38 páginas.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="La ruta hacia una empresa IA-First">
+<meta property="og:description" content="Marco de referencia, 38 páginas.">
+<meta name="theme-color" content="#0e1a17">
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1a17;color:#f3eedd;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:8px 16px;padding:8px 16px;background:#0e1a17;border-bottom:1px solid #2c3d37}
+h1{font:600 18px/1.2 Georgia,"Times New Roman",serif;margin:0;flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+select{font:inherit;color:inherit;background:#1a2a25;border:1px solid #4a5f57;border-radius:4px;min-height:44px;padding:0 8px;flex:0 1 300px;min-width:0}
+#numero{flex:none;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid #6fd3ab;outline-offset:2px}
+main{width:min(960px,100%);margin:auto;padding:16px 8px 48px;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.hoja{position:relative;background:#fff;margin:0 0 12px;border-radius:3px;overflow:hidden;scroll-margin-top:68px}
+.hoja img{display:block;width:100%;height:100%}
+.hoja p{position:absolute;inset:0;margin:0;display:grid;place-content:center;justify-items:center;gap:12px;padding:24px;text-align:center;color:#53605a}
+.hoja p button{font:inherit;min-height:44px;padding:0 16px;color:#0e1a17;background:#fff;border:1px solid #0e1a17;border-radius:4px;cursor:pointer}
+.enlace{position:absolute;padding:0;border:0;background:none;cursor:pointer}
+.enlace:hover{background:#00a86b22}
+#aviso{padding:24px;margin:20vh auto 0;max-width:44ch;text-align:center}
+[hidden]{display:none!important}
+@media(max-width:600px){header{padding:8px}h1{display:none}select{flex:1 1 auto}main{padding:8px 0 32px}.hoja{border-radius:0;margin-bottom:8px}}
+@media print{body{display:none}}
+</style>
+</head>
+<body>
+<header hidden>
+  <h1>La ruta hacia una empresa IA-First</h1>
+  <select id="seccion" aria-label="Ir a una sección"></select>
+  <span id="numero"></span>
+</header>
+<main id="documento">
+  <p id="aviso" role="status">Cargando el documento…</p>
+</main>
+<script src="../config.js"></script>
+<script src="medicion.js"></script>
+<script src="lector.js"></script>
+</body>
+</html>
