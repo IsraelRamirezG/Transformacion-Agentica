@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<title>La ruta hacia una empresa IA-First | D-TI Soluciones</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Presentación, 15 diapositivas.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:title" content="La ruta hacia una empresa IA-First">
+<meta property="og:description" content="Presentación de D-TI Soluciones, 15 diapositivas.">
+<meta name="theme-color" content="#0C1218">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@300;400;500;600;700;800&family=Open+Sans:wght@400;600;700&display=swap">
+<style>
+html,body{height:100%;margin:0;background:#0C1218}
+#aviso{position:fixed;inset:0;margin:auto;height:max-content;max-width:44ch;padding:24px;text-align:center;color:#fff;font:18px/1.5 "Open Sans",system-ui,sans-serif}
+#mandos{position:fixed;right:12px;bottom:12px;z-index:10;display:flex;align-items:center;gap:4px;padding:4px;border-radius:8px;background:rgba(23,32,42,.92);color:#fff;font:600 15px Montserrat,system-ui,sans-serif;transition:opacity .4s}
+#mandos.quieto:not(:focus-within){opacity:0}
+#mandos button{width:44px;height:44px;border:0;border-radius:5px;background:none;color:inherit;font-size:22px;cursor:pointer}
+#mandos button:hover{background:#2E3A47}
+#mandos button:disabled{opacity:.35;cursor:default}
+#mandos :focus-visible{outline:3px solid #FF9933;outline-offset:-3px}
+#mandos span{min-width:58px;text-align:center;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+@media print{#mandos{display:none!important}}
+</style>
+</head>
+<body>
+<p id="aviso" role="status">Cargando la presentación…</p>
+<div id="mandos" hidden>
+  <button type="button" id="atras" aria-label="Diapositiva anterior">&#8249;</button>
+  <span id="numero"></span>
+  <button type="button" id="adelante" aria-label="Diapositiva siguiente">&#8250;</button>
+  <button type="button" id="completa" aria-label="Pantalla completa">&#9974;</button>
+</div>
+<script src="../config.js"></script>
+<script src="medicion.js"></script>
+<script src="visor.js"></script>
+</body>
+</html>
