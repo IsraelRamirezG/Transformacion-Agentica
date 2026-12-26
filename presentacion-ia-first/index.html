@@ -23,6 +23,7 @@ html,body{height:100%;margin:0;background:#0C1218}
 #mandos button:disabled{opacity:.35;cursor:default}
 #mandos :focus-visible{outline:3px solid #FF9933;outline-offset:-3px}
 #mandos span{min-width:58px;text-align:center;font-variant-numeric:tabular-nums}
+@media(orientation:portrait){#mandos{left:0;right:0;bottom:24px;margin:auto;width:max-content}#mandos.quieto:not(:focus-within){opacity:1}}
 [hidden]{display:none!important}
 @media print{#mandos{display:none!important}}
 </style>
